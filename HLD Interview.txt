@@ -1,0 +1,21 @@
+Questions to Ask in HLD Interview:
+-----------------------------------
+
+- Who is the customer?
+- Which module to consider in interview?
+- Scale of system?
+- Consistency/Availability?
+- Sequence of events?
+- What are the APIs?
+- Microservices?
+- Type of Communication?
+- Which data is needed?
+- Data flow
+- Data store?
+- DB scaling
+- Caching and sharding
+- Fault Tolerance
+- Health Checks
+- Logging and Monitoring
+- Security
+- Algos and Data Structures		
